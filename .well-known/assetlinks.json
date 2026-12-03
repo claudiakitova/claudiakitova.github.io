@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.claudiakitova.timedrive",
+    "sha256_cert_fingerprints": ["23:68:88:7E:14:69:A1:A0:CD:1F:C6:83:72:A8:05:F7:15:22:C8:B9:78:FE:A5:3F:41:C3:93:2E:1B:86:59:08"]
+  }
+}]
